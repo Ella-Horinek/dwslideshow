@@ -1,0 +1,10 @@
+@charset "UTF-8";
+.bannerpic {
+}
+.bannerpic img {
+    width: 100%;
+    height: auto;
+}
+.footer {
+    text-align: center;
+}
